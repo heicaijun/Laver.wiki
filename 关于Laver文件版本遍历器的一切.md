@@ -6,7 +6,7 @@ Laver，最初起自Lastest Version，发现两者结合后正好是我喜欢的
 
 # 功能演示
 
-![功能演示](http://zone.heicaijun.cn/markdown/功能演示.gif)
+![功能演示](http://zone.heicaijun.cn/markdown/functions.gif)
 
 # 功能说明
 
@@ -88,7 +88,7 @@ jdk版本至少为1.7，开发工具建议Eclipse，网上教程很多，这里�
 
 3. 将官方下载源修改为国内的：
 
-| http://download.eclipse.org/windowbuilder/1.9.3/      |
+| http://download.eclipse.org/windowbuilder/1.9.3/          |
 | --------------------------------------------------------- |
 | **http://mirror.bit.edu.cn/eclipse/windowbuilder/1.9.3/** |
 
